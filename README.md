@@ -1,10 +1,11 @@
-# basic-chat-learning
+# Azure AI Chat Platform
 
-A tiny, fully local chat app for learning the essentials of a client-facing chat UI.
-No database, no auth, no cloud, no real AI. The backend just echoes a mock reply.
+A full-stack AI chat application built step by step: a React + TypeScript frontend, a Node/Express API, and (coming next) Azure infrastructure and deployment.
+
+**Current stage:** local mock backend. No database, no auth, no cloud, no real AI yet. The API echoes a mock reply so the frontend can be built and tested in isolation.
 
 ```
-basic-chat-learning/
+azure-ai-chat-platform/
   api/   Express + TypeScript mock chat API (port 3001)
   web/   React + TypeScript + Vite frontend (port 5173)
 ```
